@@ -22,12 +22,3 @@ This parameters decrease with time automatically, so that the player needs to ke
 TO DO: add pics from diagrams
 TO DO: add version content for v0, v1 and v2
 TO DO: find out and use git issues - open source projects dynamics
-
-### Things to remember!
-
-- Fail fast and fail with conviction, learn and iterate.
-- Don't expect things to come out perfectly from start.
-- Polish requires care.
-- Focus on what you are doing right, don't tunnel vision on your mistakes.
-- Keep things light and enjoy the journey.
-- Keep README updated, concise and effective.
