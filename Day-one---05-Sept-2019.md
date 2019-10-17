@@ -1,20 +1,33 @@
-So many things to learn, so little time hehehe
-Fail fast and fail with conviction, learn and iterate. Don't expect things to come out perfectly from start. Focus on what you are doing right, don't tunnel vision on your mistakes, keep things light and enjoy the journey.
+# Tamago
 
-Setting up this repo and game dev diary, gonna try to document as much of the process and decision making as possible.
-I'll maybe post one of these once a week with notes from everyday that I get to work on this, like bunch a few days together so that I don't spam this wiki with a bunch of small notes on each page
+Setting up this repo and wiki to try to improve my tech knowledge. Going to try to document as much of the process and decision making as possible.
 
-things I want to write on this post:
-- what is the project
-- why
-- how
-- deadline?
-- things done today or before, what I have so far
+TO DO: add list of things I want to study
 
-Don't forget:
-- add list of things I want to add on this project (things I want to know/study)
-- keep README updated, concise and efficient
-- figure out how to write one of this things hahaha
-- Use issues (open source projects dynamics)
+## Product
 
-soooo sleepy, gonna leave this as is and come back tomorrow to finish
+This project's main goal is to build a virtual pet game, inspired by the classic Tamagotchi, this game will have simple rules and interactions at first. If I get to keep working on it, I'll keep polishing it.
+
+### Rules
+
+There will be a pet blob, that will gain or lose health based on how well cared it is. If it loses all of its health and stay at zero for a day, it dies D:
+
+If it stays happy for a day, it grows :D
+
+To control the amount of health the blob has we'll use other parameters, like hunger, tiredness, boredom, etc.
+Each of this parameters will increase or decrease the pet's health. If the pet is really tired, it starts to lose a bit of health every minute, if on top of that the pet is also very hungry, it worsens the health loss. On the other hand, if the pet is well rested and full it will gain more and more health.
+
+This parameters decrease with time automatically, so that the player needs to keep coming back to care for their blob :3
+
+TO DO: add pics from diagrams
+TO DO: add version content for v0, v1 and v2
+TO DO: find out and use git issues - open source projects dynamics
+
+### Things to remember!
+
+- Fail fast and fail with conviction, learn and iterate.
+- Don't expect things to come out perfectly from start.
+- Polish requires care.
+- Focus on what you are doing right, don't tunnel vision on your mistakes.
+- Keep things light and enjoy the journey.
+- Keep README updated, concise and effective.
